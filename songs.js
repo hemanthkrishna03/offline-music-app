@@ -16,7 +16,10 @@ window.songs = [
   { title: "Edo Oka Ragam", file: "songs/Edo_Oka_Raagam.mp3" },
   { title: "Jaamu Rathiri", file: "songs/jaamu_rathiri.mp3" },
   { title: "Kannula Logililo", file: "songs/kannula_logililo.mp3" },
-  { title: "Apuroopamainadamma Aadaj", file: "songs/apuroopamainadamma_aadajanma.mp3" },
+  {
+    title: "Apuroopamainadamma Aadaj",
+    file: "songs/apuroopamainadamma_aadajanma.mp3",
+  },
   { title: "Emaindo Emo", file: "songs/emaindo_emo.mp3" },
   { title: "Mallela Vana", file: "songs/mallela_vana.mp3" },
   { title: "Pallavinchu Toli", file: "songs/pallavinchu_toli.mp3" },
@@ -250,7 +253,10 @@ window.songs = [
   { title: "Bapu Gari", file: "songs/Bapu_Gari.mp3" },
   { title: "Time To Party", file: "songs/Time_To_Party.mp3" },
   { title: "Katamarayuda", file: "songs/Katamarayuda.mp3" },
-  { title: "Aadevadanna Eedevadanna", file: "songs/Aadevadanna_Eedevadanna.mp3" },
+  {
+    title: "Aadevadanna Eedevadanna",
+    file: "songs/Aadevadanna_Eedevadanna.mp3",
+  },
   { title: "O Pilla Shubhanalla", file: "songs/O_Pilla_Shubhanalla.mp3" },
   { title: "Tauba Tauba", file: "songs/Tauba_Tauba.mp3" },
   { title: "Mira Mira Meesam", file: "songs/Mira_Mira_Meesam.mp3" },
@@ -307,7 +313,10 @@ window.songs = [
   { title: "Gudilo Badilo", file: "songs/Gudilo_Badilo.mp3" },
   { title: "Seeti Maar", file: "songs/Seeti_Maar.mp3" },
   { title: "Sainika", file: "songs/Sainika.mp3" },
-  { title: "Lover Also Fighter Also", file: "songs/Lover _Also_Fighter_Also.mp3" },
+  {
+    title: "Lover Also Fighter Also",
+    file: "songs/Lover _Also_Fighter_Also.mp3",
+  },
   { title: "Beautiful Love", file: "songs/Beautiful_Love.mp3" },
   { title: "Yenniyello Yenniyello", file: "songs/Yenniyello_Yenniyello.mp3" },
   { title: "Iraga Iraga", file: "songs/Iraga_Iraga.mp3" },
@@ -642,11 +651,17 @@ window.songs = [
   { title: "Paatashaala", file: "songs/Paatashaala.mp3" },
   { title: "Power Of Youth", file: "songs/Power_Of_Youth.mp3" },
   { title: "Aaj Se Teri", file: "songs/Aaj_Se_Teri.mp3" },
-  { title: "Abhi Toh Party Shuru Hui Hai", file: "songs/Abhi_Toh_Party_Shuru_Hui_Hai.mp3" },
+  {
+    title: "Abhi Toh Party Shuru Hui Hai",
+    file: "songs/Abhi_Toh_Party_Shuru_Hui_Hai.mp3",
+  },
   { title: "Abhinetri", file: "songs/Abhinetri.mp3" },
   { title: "Alaakaa Loova", file: "songs/Alaakaa_Loova.mp3" },
   { title: "Allo Nerello", file: "songs/Allo_Nerello.mp3" },
-  { title: "Andachandala chandamama", file: "songs/Andachandala_chandamama.mp3" },
+  {
+    title: "Andachandala chandamama",
+    file: "songs/Andachandala_chandamama.mp3",
+  },
   { title: "ANIMAL Abrar s Entry", file: "songs/ANIMAL_Abrar_s_Entry.mp3" },
   { title: "Animal Arjan Vailly", file: "songs/Animal_Arjan_Vailly.mp3" },
   { title: "Balu Gani lntilona", file: "songs/Balu_Gani_lntilona.mp3" },
@@ -655,14 +670,23 @@ window.songs = [
   { title: "Digu Digu Digu Naaga", file: "songs/Digu_Digu_Digu_Naaga.mp3" },
   { title: "Eeswaran", file: "songs/Eeswaran.mp3" },
   { title: "Endhayya Saami", file: "songs/Endhayya_Saami.mp3" },
-  { title: "prema yatralaku mohanbabu.mp3", file: "songs/prema_yatralaku_mohanbabu.mp3" },
-  { title: "Kallajodu College Papa Telugu", file: "songs/Kallajodu_College_Papa_Telugu.mp3" },
+  {
+    title: "prema yatralaku mohanbabu.mp3",
+    file: "songs/prema_yatralaku_mohanbabu.mp3",
+  },
+  {
+    title: "Kallajodu College Papa Telugu",
+    file: "songs/Kallajodu_College_Papa_Telugu.mp3",
+  },
   { title: "Kanchana", file: "songs/Kanchana.mp3" },
   { title: "Laddu Gaani Pelli", file: "songs/Laddu_Gaani_Pelli.mp3" },
   { title: "Lyrical", file: "songs/Lyrical.mp3" },
   { title: "Maula Maula Singham", file: "songs/Maula_Maula_Singham_128.mp3" },
   { title: "Maya Bazar", file: "songs/Maya_Bazar.mp3" },
-  { title: "Chinuku Chinuku Andhalatho", file: "songs/Chinuku_Chinuku_Andhalatho.mp3" },
+  {
+    title: "Chinuku Chinuku Andhalatho",
+    file: "songs/Chinuku_Chinuku_Andhalatho.mp3",
+  },
   { title: "Nannu Dochukunduvate", file: "songs/Nannu_Dochukunduvate.mp3" },
   { title: "Prema Yatralaku", file: "songs/Prema_Yatralaku.mp3" },
   { title: "Proud Se Single With Telugu", file: "songs/Proud_Se_Single.mp3" },
@@ -678,15 +702,28 @@ window.songs = [
   { title: "Yegarali", file: "songs/Yegarali.mp3" },
   { title: "Yeh lshq Hai", file: "songs/Yeh_lshq_Hai.mp3" },
   { title: "Zinda", file: "songs/Zinda.mp3" },
-  { title: "Zinda Bhaag Milkha Bhaag", file: "songs/Zinda_Bhaag_Milkha_Bhaag.mp3" },
+  {
+    title: "Zinda Bhaag Milkha Bhaag",
+    file: "songs/Zinda_Bhaag_Milkha_Bhaag.mp3",
+  },
   { title: "ఆగిపోతే తప్పు", file: "songs/ఆగిపోతే_తప్పు.mp3" },
-  { title: "Bangaru Bathukammanu Intina perichi", file: "songs/Bangaru_Bathukammanu_Intina_perichi.mp3" },
+  {
+    title: "Bangaru Bathukammanu Intina perichi",
+    file: "songs/Bangaru_Bathukammanu_Intina_perichi.mp3",
+  },
   { title: "Chithu Chithu bomma", file: "songs/Chithu_Chithu_bomma.mp3" },
   { title: "Em Em Puvapune", file: "songs/Em_Em_Puvapune.mp3" },
-  { title: "Nammaku Adallaloni Premalani", file: "songs/Nammaku_Adallaloni_Premalani.mp3" },
+  {
+    title: "Nammaku Adallaloni Premalani",
+    file: "songs/Nammaku_Adallaloni_Premalani.mp3",
+  },
   { title: "Nannu Lalinchu", file: "songs/Nannu_Lalinchu.mp3" },
-  { title: "Pacha Pachani palle Bathukamma", file: "songs/Pacha_Pachani_palle_Bathukamma.mp3" },
+  {
+    title: "Pacha Pachani palle Bathukamma",
+    file: "songs/Pacha_Pachani_palle_Bathukamma.mp3",
+  },
   { title: "Sirulolikinche", file: "songs/Sirulolikinche.mp3" },
-  { title: "Regumulloe", file: "songs/Regumulloe.mp3" }
-  
-]
+  { title: "Regumulloe", file: "songs/Regumulloe.mp3" },
+  { title: "Bhuj", file: "songs/Bhuj.mp3" },
+  { title: "IB 71", file: "songs/IB_71.mp3" }
+];

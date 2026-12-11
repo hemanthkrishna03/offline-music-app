@@ -714,16 +714,8 @@ window.songs = [
   { title: "Chithu Chithu bomma", file: "songs/Chithu_Chithu_bomma.mp3" },
   { title: "Em Em Puvapune", file: "songs/Em_Em_Puvapune.mp3" },
   {
-    title: "Nammaku Adallaloni Premalani",
-    file: "songs/Nammaku_Adallaloni_Premalani.mp3",
-  },
-  { title: "Nannu Lalinchu", file: "songs/Nannu_Lalinchu.mp3" },
-  {
     title: "Pacha Pachani palle Bathukamma",
     file: "songs/Pacha_Pachani_palle_Bathukamma.mp3",
   },
-  { title: "Sirulolikinche", file: "songs/Sirulolikinche.mp3" },
   { title: "Regumulloe", file: "songs/Regumulloe.mp3" },
-  { title: "Bhuj", file: "songs/Bhuj.mp3" },
-  { title: "IB 71", file: "songs/IB_71.mp3" }
 ];

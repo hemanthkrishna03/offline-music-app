@@ -1,45 +1,73 @@
 
 @echo off
-title Music PWA - GitHub Update
+title Music PWA GitHub Update
 
-echo =====================================
-echo       Updating Music PWA on GitHub
-echo =====================================
+echo.
+echo ==================================
+echo     MUSIC PWA - GITHUB UPDATE
+echo ==================================
+echo.
 
-git add -A
+cd /d "%~dp0"
 
-git diff --cached --quiet
-if %errorlevel%==0 (
-    echo.
-    echo No changes detected. Nothing to upload.
-    pause
-    exit /b 0
-)
-
-set /p message="Enter commit message: "
-
-if "%message%"=="" set message=Update Music PWA
-
-git commit -m "%message%"
-
+echo Checking Git...
+git --version
 if errorlevel 1 (
     echo.
-    echo Commit failed. Please check the error.
-    pause
-    exit /b 1
-)
-
-git push
-
-if errorlevel 1 (
-    echo.
-    echo GitHub push failed. Please check the error.
+    echo ERROR: Git is not installed or not available in PATH.
     pause
     exit /b 1
 )
 
 echo.
-echo =====================================
-echo       GitHub Updated Successfully!
-echo =====================================
+echo Checking project folder...
+git rev-parse --show-toplevel
+if errorlevel 1 (
+    echo.
+    echo ERROR: This folder is not a Git repository.
+    pause
+    exit /b 1
+)
+
+echo.
+echo Adding changed files...
+git add -A
+if errorlevel 1 (
+    echo ERROR: Could not add files.
+    pause
+    exit /b 1
+)
+
+echo.
+git diff --cached --quiet
+if not errorlevel 1 (
+    echo No new changes to upload.
+    pause
+    exit /b 0
+)
+
+echo.
+set /p message=Enter your update message: 
+if "%message%"=="" set message=Update Music PWA
+
+echo.
+echo Creating commit...
+git commit -m "%message%"
+if errorlevel 1 (
+    echo Commit failed.
+    pause
+    exit /b 1
+)
+
+echo.
+echo Uploading to GitHub...
+git push
+if errorlevel 1 (
+    echo GitHub upload failed.
+    pause
+    exit /b 1
+)
+
+echo.
+echo SUCCESS! Your changes were pushed to GitHub.
 pause

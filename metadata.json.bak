@@ -8242,6 +8242,17 @@
         "track": "Unknown",
         "file": "/music/IB_71.mp3",
         "cover": "/covers/default.jpg"
+    },
+    {
+        "title": "Maaye (KoshalWorld.Com)",
+        "Singers": "B Praak (KoshalWorld.Com)",
+        "album": "Maaye (KoshalWorld.Com)",
+        "albumArtist": "Unknown",
+        "composer": "Unknown",
+        "genre": "Unknown",
+        "year": "2026",
+        "track": "Unknown",
+        "file": "/music/Maaye.mp3",
+        "cover": "/covers/Maaye.jpg"
     }
-
-] 
+]

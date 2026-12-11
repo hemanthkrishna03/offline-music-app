@@ -8254,5 +8254,17 @@
         "track": "Unknown",
         "file": "/music/Maaye.mp3",
         "cover": "/covers/Maaye.jpg"
+    },
+    {
+        "title": "Hindustan Lo-SenSongsMp3.Co",
+        "Singers": "Udit Narayan, Jaspinder Narula",
+        "album": "Jayam Manadera (2000)",
+        "albumArtist": "Venkatesh, Soundarya",
+        "composer": "Vandemataram Srinivas",
+        "genre": "SenSongsPk.Com",
+        "year": "2000",
+        "track": "0",
+        "file": "/music/Hindustan_Lo.mp3",
+        "cover": "/covers/Hindustan_Lo.jpg"
     }
 ]

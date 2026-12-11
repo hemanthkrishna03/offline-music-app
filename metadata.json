@@ -8194,5 +8194,18 @@
         "track": "5",
         "file": "/music/Sirulolikinche.mp3",
         "cover": "/covers/Sirulolikinche.jpg"
+    },
+    {
+        "title": "Nannu Lalinchu",
+        "Singers": "S.A. Raj Kumar, Sujatha Mohan, Unni Menon",
+        "album": "Cheppave Chirugalee",
+        "albumArtist": "S.A. Raj Kumar",
+        "composer": "Unknown",
+        "genre": "Telugu",
+        "year": "Unknown",
+        "track": "Unknown",
+        "file": "/music/Nannu_Lalinchu.mp3",
+        "cover": "/covers/Nannu_Lalinchu.jpg"
     }
+
 ]

@@ -714,5 +714,7 @@ window.songs = [
   { title: "Chithu Chithu bomma", file: "songs/Chithu_Chithu_bomma.mp3" },
   { title: "Em Em Puvapune", file: "songs/Em_Em_Puvapune.mp3" },
   { title: "Regumulloe", file: "songs/Regumulloe.mp3" },
-  { title: "05 - Sirulolikinche [www.SenSongsMp3.co]", file: "songs/Sirulolikinche.mp3"}
+  { title: "05 - Sirulolikinche [www.SenSongsMp3.co]", file: "songs/Sirulolikinche.mp3"},
+  { title: "Nannu Lalinchu", file: "songs/Nannu_Lalinchu.mp3"}
+
 ];

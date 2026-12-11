@@ -717,6 +717,8 @@ window.songs = [
   { title: "05 - Sirulolikinche [www.SenSongsMp3.co]", file: "songs/Sirulolikinche.mp3"},
   { title: "Nannu Lalinchu", file: "songs/Nannu_Lalinchu.mp3"},
   { title: "Nammaku_Adallaloni_Premalani", file: "songs/Nammaku_Nammaku.mp3"},
+  { title: "Nammaku_Adallaloni_Premalani", file: "songs/Bhuj.mp3"},
+  { title: "Nammaku_Adallaloni_Premalani", file: "songs/IB_71.mp3"}
   
 
 ];

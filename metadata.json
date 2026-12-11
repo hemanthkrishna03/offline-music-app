@@ -8218,6 +8218,30 @@
         "track": "Unknown",
         "file": "/music/Nammaku_Nammaku.mp3",
         "cover": "/covers/Nammaku_Adallaloni_Premalani.jpg"
+    },
+    {
+        "title": "Bhuj",
+        "Singers": "Unknown",
+        "album": "Unknown",
+        "albumArtist": "Unknown",
+        "composer": "Unknown",
+        "genre": "Unknown",
+        "year": "Unknown",
+        "track": "Unknown",
+        "file": "/music/Bhuj.mp3",
+        "cover": "/covers/default.jpg"
+    },
+    {
+        "title": "IB_71",
+        "Singers": "Unknown",
+        "album": "Unknown",
+        "albumArtist": "Unknown",
+        "composer": "Unknown",
+        "genre": "Unknown",
+        "year": "Unknown",
+        "track": "Unknown",
+        "file": "/music/IB_71.mp3",
+        "cover": "/covers/default.jpg"
     }
 
 ]

@@ -713,9 +713,6 @@ window.songs = [
   },
   { title: "Chithu Chithu bomma", file: "songs/Chithu_Chithu_bomma.mp3" },
   { title: "Em Em Puvapune", file: "songs/Em_Em_Puvapune.mp3" },
-  {
-    title: "Pacha Pachani palle Bathukamma",
-    file: "songs/Pacha_Pachani_palle_Bathukamma.mp3",
-  },
   { title: "Regumulloe", file: "songs/Regumulloe.mp3" },
+  { title: "05 - Sirulolikinche [www.SenSongsMp3.co]", file: "songs/Sirulolikinche.mp3"}
 ];

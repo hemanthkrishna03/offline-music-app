@@ -8172,18 +8172,6 @@
         "cover": "/covers/Bathukamma.jpg"
     },
     {
-        "title": "V6 Bathukamma Song 2015 || V6 Exclusive Songs",
-        "Singers": "V6 News Telugu",
-        "album": "Unknown",
-        "albumArtist": "Unknown",
-        "composer": "Unknown",
-        "genre": "Unknown",
-        "year": "Unknown",
-        "track": "Unknown",
-        "file": "/music/Pacha_Pachani_palle_Bathukamma.mp3",
-        "cover": "/covers/Bathukamma.jpg"
-    },
-    {
         "title": "01 - Regumulloe-(www.SenSongsMp3.co)",
         "Singers": "Karthik, M.M. Srilekha, Noyal",
         "album": "Chandamama (2007)",
@@ -8194,5 +8182,17 @@
         "track": "1",
         "file": "/music/Regumulloe.mp3",
         "cover": "/covers/Regumullole.jpg"
+    },
+    {
+        "title": "05 - Sirulolikinche [www.SenSongsMp3.co]",
+        "Singers": "S.P. Balu, Chitra",
+        "album": "Yamaleela (1994)",
+        "albumArtist": "Satyanarayana Kaikala, Ali, Manju Bhargavi, Indraja",
+        "composer": "Unknown",
+        "genre": "Unknown",
+        "year": "1994",
+        "track": "5",
+        "file": "/music/Sirulolikinche.mp3",
+        "cover": "/covers/Sirulolikinche.jpg"
     }
 ]
